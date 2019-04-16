@@ -22,6 +22,7 @@ description     | string    | not null
 purchase        | float     | not null
 asking          | float     | not null
 sold            | float     | default 0
+sites           | text      | array, default []
 
 + Index on `:name`
 + `user_id` is a reference to the user table
