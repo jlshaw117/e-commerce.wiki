@@ -15,3 +15,6 @@
     + picture
     + sits listed on
 
+## Graph
+
++ Display a graph showing pertinant information
