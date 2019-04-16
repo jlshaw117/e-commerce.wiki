@@ -21,6 +21,5 @@ description     | string    | not null
 purchase        | float     | not null
 asking          | float     | not null
 sold            | float     | default 0
-quantity        | integer   | not null
 
 + Index on `:name`
